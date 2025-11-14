@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Dewa Inspirasi — Plus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1>Dewa Inspirasi — Plus</h1>
+      <p class="tag">Musik • Video • Sosial • AI</p>
+    </div>
+  </header>
+
+  <main class="wrap grid">
+
+    <section class="card player">
+      <h2>🎵 YouTube Player</h2>
+      <iframe id="ytFrame" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+      <div class="controls">
+        <button id="randBtn">Random Lagu</button>
+        <select id="playlist"></select>
+      </div>
+
+      <div class="yt-search">
+        <input id="ytQuery" placeholder="Cari video YouTube..." />
+        <button id="ytSearchBtn">Cari</button>
+        <div id="ytResults"></div>
+      </div>
+    </section>
+
+    <section class="card social">
+      <h2>📱 Instagram / TikTok Embed</h2>
+      <p>Tempel URL postingan atau embed HTML, lalu tekan Tampilkan.</p>
+      <textarea id="embedInput" placeholder="https://www.tiktok.com/..., https://www.instagram.com/p/..., or <iframe...>"></textarea>
+      <div><button id="showEmbed">Tampilkan</button></div>
+      <div id="embedOut" class="embedOut"></div>
+    </section>
+
+    <section class="card ai">
+      <h2>🤖 AI Pintar (Demo + Optional Real API)</h2>
+      <p class="muted">Demo offline aktif. Untuk AI nyata, set PROXY_URL in <code>config.js</code>.</p>
+      <textarea id="aiInput" placeholder="Tanyakan sesuatu..."></textarea>
+      <div class="ai-actions">
+        <button id="aiBtn">Kirim (Demo)</button>
+        <button id="aiRealBtn">Kirim via Server (optional)</button>
+      </div>
+      <div id="aiOut" class="aiOut"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><small>© 2025 Dewa Inspirasi — Plus</small></div>
+  </footer>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
